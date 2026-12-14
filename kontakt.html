@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="Slike/images (1).png" alt="Open Road Pub logo">
+        </a>
+        <input type="checkbox" id="meni-dugme" class="meni-prekidac">
+        <label for="meni-dugme" class="meni-ikona">Meni</label>
+        <nav>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="galerija.html">Galerija</a></li>
+                <li><a href="kontakt.html" class="aktivno">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="stranica-zaglavlje">
+        <h1>Kontakt</h1>
+        <p>Rezervišite sto ili nam pošaljite poruku, rado ćemo vam odgovoriti.</p>
+    </section>
+    <section class="kontakt-sekcija">
+        <div class="kontakt-okvir">
+            <form class="forma" action="#" method="post">
+                <label for="ime">Ime i prezime</label>
+                <input type="text" id="ime" name="ime" placeholder="Unesite ime i prezime" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Unesite email adresu" required>
+
+                <label for="datum">Datum rezervacije</label>
+                <input type="date" id="datum" name="datum">
+
+                <label for="osobe">Broj osoba</label>
+                <input type="number" id="osobe" name="osobe" min="1" max="50" placeholder="Npr. 4">
+
+                <label for="poruka">Poruka</label>
+                <textarea id="poruka" name="poruka" rows="5" placeholder="Napišite poruku"></textarea>
+
+                <button type="submit" class="dugme-posalji">Pošalji</button>
+            </form>
+            <div class="kontakt-info">
+                <h2>Gde se nalazimo</h2>
+                <p><strong>Adresa:</strong> Srpskih Vladara 10, Apatin</p>
+                <p><strong>Telefon:</strong> <a href="tel:+381631033233" class="kontakt-veza">+381 63 1033233</a></p>
+                <p><strong>Email:</strong> <a href="mailto:rajacicmilanpr@gmail.com" class="kontakt-veza">rajacicmilanpr@gmail.com</a></p>
+
+                <h2>Radno vreme</h2>
+                <p>Ponedeljak - Četvrtak: 08:00 - 23:00</p>
+                <p>Petak - Subota: 08:00 - 01:00</p>
+                <p>Nedelja: 09:00 - 22:00</p>
+
+                <h2>Pratite nas</h2>
+                <p>
+                    <a href="https://www.instagram.com/open_road_pub/" target="_blank" class="kontakt-veza">Instagram</a>
+                    |
+                    <a href="https://www.facebook.com/open.road.pub/" target="_blank" class="kontakt-veza">Facebook</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="mapa">
+            <iframe
+                src="https://maps.google.com/maps?q=45.6716045,18.9803782&z=17&output=embed"
+                title="Open Road Pub na mapi"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+            <a href="https://www.google.com/maps/place/Open+Road+Pub/@45.6716044,18.9755073,17z/data=!3m1!4b1!4m6!3m5!1s0x475cc7061f36032d:0x7c60819cc1e418bb!8m2!3d45.6716045!4d18.9803782!16s%2Fg%2F11k3hnx74w" target="_blank" class="mapa-dugme">Otvori na Google mapama</a>
+        </div>
+    </section>
+    <footer>
+        <div class="podnozje-okvir">
+            <div class="podnozje">
+                <h3>Open Road Pub</h3>
+                <p>Posluživanje za stolom i bašta u centru grada.</p>
+            </div>
+            <div class="podnozje">
+                <h3>Radno vreme</h3>
+                <p>Ponedeljak - Četvrtak: 08:00 - 23:00</p>
+                <p>Petak - Subota: 08:00 - 01:00</p>
+                <p>Nedelja: 09:00 - 22:00</p>
+            </div>
+        </div>
+        <p class="podnozje-dno">ORP - Open Road Pub</p>
+    </footer>
+</body>
+</html>
